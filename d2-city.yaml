@@ -1,0 +1,19 @@
+path: /root/hw5/datasets/D2-City
+train: images/train
+val: images/val
+test: images/test
+
+nc: 12
+names:
+  0: car
+  1: van
+  2: bus
+  3: truck
+  4: person
+  5: bicycle
+  6: motorcycle
+  7: open-tricycle
+  8: closed-tricycle
+  9: forklift
+  10: large-block
+  11: small-block
